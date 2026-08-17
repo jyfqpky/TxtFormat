@@ -8,7 +8,7 @@
   "scripts": {
     "dev": "vite --host",
     "build": "vue-tsc --noEmit && vite build --base=/paper-assistant/",
-    "build-single-file": "vue-tsc --noEmit && vite build --base=/paper-assistant/ --mode single-file",
+    "build-single-file": "vite build --base=/paper-assistant/ --mode single-file",
     "preview": "vite preview"
   },
   "dependencies": {
