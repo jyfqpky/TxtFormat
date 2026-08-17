@@ -1,20 +1,12 @@
-<h1 align="center">📝论文工具</h1>
+<h1 align="center">📝文本格式化</h1>
 
 <p align="center">
-  <a href="https://laorange.github.io/paper-assistant/" target="_blank">在线使用(GitHub)</a>
+  <a href="https://github.com/jyfqpky/TxtFormat" target="_blank">源码仓库</a>
   |
-  <a href="https://laorange.gitee.io/paper-assistant" target="_blank">在线使用(Gitee)</a>
-  |
-  <a href="https://github.com/swjqq/utools-paper-assistant" target="_blank">uTools插件</a><a href="https://github.com/swjqq" target="_blank">(@swjqq)</a>
-</p>
-
-<p align="center">
   <a href="/src/assets/UpdatedLogs.md" target="_blank">更新日志</a>
-  |
-  <a href="https://www.bilibili.com/video/BV1ZG4y1N7oM/" target="_blank">视频介绍</a>
-  |
-  <a href="http://qny.quoi.top/img/sponsor-qr.jpg" target="_blank">鼓励作者</a>
 </p>
+
+> 本项目基于 [laorange/paper-assistant](https://github.com/laorange/paper-assistant) 修改，遵循 AGPL-3.0 开源协议。mod by jyfqpky
 
 ## 功能
 
@@ -26,15 +18,9 @@
 
 💡开发这个项目正是为了解决这些问题。
 
-🚩如何使用？可直接[在线使用](https://laorange.gitee.io/paper-assistant)后点击"使用说明"，或前往B站查看[视频介绍](https://www.bilibili.com/video/BV1ZG4y1N7oM/)。
+🚩如何使用？可直接在页面上点击"使用说明"查看详细教程。
 
-#### (2) 英文语法检查
-
-~~✍如果您在电脑上在线使用，在输入英文时，将为您检查语法 (基于[Grammarly](https://developer.grammarly.com/))。~~
-
-😭Grammarly的开发者接口已于2024年1月10日废弃，目前该功能已无法使用，详情可见其[官网公告](https://developer.grammarly.com/)。
-
-#### (3) 其他辅助功能
+#### (2) 其他辅助功能
 
 - 删除引用角标，如: [1], [2, 3], [4-7], (1), (2, 3), (4-7)...
 - 全角字符转半角字符
@@ -61,22 +47,9 @@
 
 有条件复制粘贴的话还是不太建议用OCR，识别不准确的话会产生新的麻烦。
 
-#### 未来考虑加入翻译功能吗？
-
-不考虑。若需PDF翻译功能，建议使用[知云文献](http://www.zhiyunwenxian.cn/)。
-
-#### 空行空格乱码等痛点是在哪些软件出现的？
-
-空行素材来自**Acrobat**，空格素材来自**Zotero**，乱码素材来源于**CAJViewer**，全角字符素材来自**知云文献**，重复换行素材来源于**Typora**。
-
-#### 还有哪些具有相似功能的程序？
-
-1. 若使用quicker，可搜索安装**英文规范粘贴**和**中文规范粘贴**插件。
-2. **copy++**：[项目地址](https://github.com/CopyPlusPlus/CopyPlusPlus) | [官方网站](https://copyplusplus.tk/)
-
 ## 致开发者
 
-😉为方便看代码的朋友，我把文本处理的方法都单独整理成了[一个文件](https://github.com/laorange/paper-assistant/blob/master/src/assets/ts/article-copy-tool/handlers.ts)，并写了注释、规范了接口：
+😉为方便看代码的朋友，文本处理的方法都单独整理成了 [handlers.ts](https://github.com/jyfqpky/TxtFormat/blob/master/src/assets/ts/article-copy-tool/handlers.ts)，并写了注释、规范了接口：
 
 ```typescript
 // handlers.ts
@@ -87,8 +60,13 @@ export interface TextHandler {
 }
 ```
 
-😄若您有好的想法，可以在以上内容的基础上修改。欢迎在GitHub仓库上发起 [`pull request`](https://github.com/laorange/paper-assistant/pulls)😊
+😄若您有好的想法，欢迎在 GitHub 仓库上发起 [`pull request`](https://github.com/jyfqpky/TxtFormat/pulls) 😊
 
 🥳若您觉得本项目还不错，可以在页面右上角为本项目点上一颗⭐~
 
-<div align="center"><img src="https://api.star-history.com/svg?repos=laorange/paper-assistant&type=Date" alt="Star History Chart" /></div>
+## 开源协议
+
+本项目基于 [laorange/paper-assistant](https://github.com/laorange/paper-assistant) 修改，遵循 [AGPL-3.0](./LICENSE) 开源协议。
+
+- Copyright © laorange (原作者)
+- mod by jyfqpky
